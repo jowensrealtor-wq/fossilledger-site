@@ -458,29 +458,6 @@
   .code-chip .cnum { font-family: var(--mono); font-size: 0.66rem; color: var(--teal); letter-spacing: 0.14em; }
   .code-chip .cname { font-size: 0.92rem; font-weight: 600; margin-top: 4px; }
 
-  /* ─────────── TESTIMONIALS ─────────── */
-  .tgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .tcard {
-    background: var(--panel);
-    border: 1px solid var(--line-soft);
-    border-radius: 12px;
-    padding: 28px 26px;
-    display: flex; flex-direction: column;
-  }
-  .tcard .quote { font-size: 0.98rem; color: var(--ink); margin-bottom: 20px; line-height: 1.65; flex: 1; }
-  .tcard .who { display: flex; align-items: center; gap: 12px; }
-  .tcard .avatar {
-    width: 40px; height: 40px; border-radius: 50%;
-    background: linear-gradient(135deg, var(--teal-deep), var(--teal-2));
-    color: var(--bg); font-weight: 800; font-size: 0.9rem;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .tcard .who .name { font-size: 0.88rem; font-weight: 600; }
-  .tcard .who .role { font-size: 0.76rem; color: var(--dim); }
-  .stars { color: var(--teal); font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 14px; }
-
-  @media (max-width: 820px) { .tgrid { grid-template-columns: 1fr; } }
-
   /* ─────────── PRODUCTS ─────────── */
   .prod-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
   .prod {
@@ -842,43 +819,6 @@
       <div class="code-chip reveal"><div class="cnum">CODE 10</div><div class="cname">Version Control</div></div>
       <div class="code-chip reveal"><div class="cnum">CODE 11</div><div class="cname">System Sync</div></div>
     </div>
-  </div>
-</section>
-
-<!-- ══════════ TESTIMONIALS / SOCIAL PROOF ══════════ -->
-<section class="alt">
-  <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="mono-label">Early Readers</span>
-      <h2>Built for the skeptics — and winning them over</h2>
-    </div>
-    <div class="tgrid">
-      <div class="tcard reveal">
-        <div class="stars">★★★★★</div>
-        <p class="quote">"I've bounced off every meditation app and wellness book I've tried. This is the first one that talked to me like an engineer instead of a patient. The 'boot sequence' idea alone changed my mornings."</p>
-        <div class="who">
-          <div class="avatar">DR</div>
-          <div><div class="name">Daniel R.</div><div class="role">Software Engineer</div></div>
-        </div>
-      </div>
-      <div class="tcard reveal">
-        <div class="stars">★★★★★</div>
-        <p class="quote">"Finally — nervous system regulation explained through mechanisms, not metaphors. I trust it precisely because it tells me where the science is solid and where it isn't."</p>
-        <div class="who">
-          <div class="avatar">ML</div>
-          <div><div class="name">Maya L.</div><div class="role">Product Manager</div></div>
-        </div>
-      </div>
-      <div class="tcard reveal">
-        <div class="stars">★★★★★</div>
-        <p class="quote">"The workbook is the part that made it stick. It's not journaling prompts — it's an actual debugging tool. I finally understand why my energy crashes and what to do about it."</p>
-        <div class="who">
-          <div class="avatar">JT</div>
-          <div><div class="name">James T.</div><div class="role">Founder</div></div>
-        </div>
-      </div>
-    </div>
-    <p style="text-align:center; margin-top:24px; font-size:0.78rem; color:var(--dim); font-family:var(--mono); letter-spacing:0.1em;">Representative reader responses. Individual results vary.</p>
   </div>
 </section>
 
